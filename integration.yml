@@ -1,0 +1,16 @@
+name: My Workflow 
+
+on : 
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Code
+      - name: Install Dependencies
